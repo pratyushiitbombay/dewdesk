@@ -209,6 +209,27 @@ body:not(.fx-dewy) footer .zz, body:not(.fx-dewy) #sleepPet { display: none }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important }
 }
+
+/* What's new (2026-12-08): swap the cards each release; move the old ones into Earlier versions. */
+.newpill { display:inline-flex; align-items:center; gap:8px; font-size:14px; padding:5px 6px 5px 6px; border-radius:999px; background:var(--surface);
+  border:1px solid var(--line); color:var(--ink); text-decoration:none; box-shadow:0 6px 16px -10px rgba(60,30,100,.35) }
+.newpill b { font:600 12px var(--f-mono); letter-spacing:.06em; text-transform:uppercase; background:var(--dew); color:var(--surface); padding:3px 9px; border-radius:999px }
+.newpill span { padding-right:8px } .newpill:hover { border-color:var(--dew) }
+.news { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px }
+.news .card { grid-template-columns:44px minmax(0,1fr); column-gap:14px; align-items:start; padding:20px }
+.news .card .ic { grid-row:span 2; width:44px; height:44px; border-radius:12px; background:var(--dew-soft); color:var(--dew); display:grid; place-items:center; font:600 20px var(--f-display) }
+.alsonew { margin-top:22px; display:flex; flex-wrap:wrap; gap:8px; align-items:center }
+.alsonew > b { font:600 15px var(--f-display); margin-right:4px }
+.alsonew span { font-size:14px; padding:4px 12px; border-radius:999px; background:var(--dew-soft) }
+.alsonew span.fix::before { content:"Fixed · "; color:var(--muted) }
+.earlier { margin-top:28px; border-top:1px solid var(--line); padding-top:18px }
+.earlier summary { cursor:pointer; font:600 16px var(--f-display); color:var(--muted); list-style:none }
+.earlier summary::-webkit-details-marker { display:none }
+.earlier summary::before { content:"▸ "; color:var(--dew) } .earlier[open] summary::before { content:"▾ " }
+.earlier .ver { margin-top:16px; display:grid; grid-template-columns:150px minmax(0,1fr); gap:6px 20px; font-size:15px }
+.earlier .ver dt { font:500 13px var(--f-mono); color:var(--muted); padding-top:2px }
+.earlier .ver dd { margin:0; color:var(--ink) }
+@media (max-width:760px) { .news { grid-template-columns:minmax(0,1fr) } .earlier .ver { grid-template-columns:minmax(0,1fr) } }
 </style>
 </head>
 <body class="fx-round fx-dewy fx-tilt fx-shiny fx-blur fx-star fx-glass fx-loop fx-spot fx-reveal bg-glow tex-dew">
@@ -219,10 +240,11 @@ body:not(.fx-dewy) footer .zz, body:not(.fx-dewy) #sleepPet { display: none }
 
   <header class="top">
     <a class="brand" href="#top"><img class="icon-light" src="img/icon-light.png" alt=""><img class="icon-dark" src="img/icon-dark.png" alt="">Dewdesk</a>
-    <nav><a href="#features">Features</a><a href="#install">Install</a><a href="#privacy">Privacy</a><a href="#credits">Credits</a></nav>
+    <nav><a href="#new">What's new</a><a href="#features">Features</a><a href="#install">Install</a><a href="#privacy">Privacy</a><a href="#credits">Credits</a></nav>
   </header>
 
   <div class="hero" id="top">
+    <a class="newpill" href="#new"><b>New</b><span>Version 0.1.2: add videos from any website →</span></a>
     <h1><span class="w" style="--i:0">Your</span> <span class="w" style="--i:1">desktop,</span> <span class="w" style="--i:2"><em>alive.</em></span></h1>
     <p class="lede">Live video wallpapers, real-time weather effects, a video on your Lock Screen and a little dewdrop
       friend who walks along your windows. A free menu bar app for Macs with Apple silicon.</p>
@@ -240,6 +262,30 @@ body:not(.fx-dewy) footer .zz, body:not(.fx-dewy) #sleepPet { display: none }
   <div class="chin"></div>
   <div class="stand"></div>
   <p class="caption muted">Paranal time-lapse by ESO/C. Malin, with the Northern Lights effect on top. Dewy is on the desktop, and another one walks along the top of the screen. Click it.</p>
+
+  <section id="new">
+    <div class="sec-head rv">
+      <div class="kicker">What's new · version 0.1.2 · 8 December 2026</div>
+      <h2>Videos from anywhere, effects for every screen</h2>
+      <p class="muted">Already using Dewdesk 0.1.1? Download this version once; from now on Dewdesk tells you when there's a new one.</p>
+    </div>
+    <div class="news rv">
+      <div class="card"><div class="ic">↘</div><b>Add from Link</b><p>Paste a link from any website. Dewdesk finds the videos on the page and adds the one you pick to your Library.</p></div>
+      <div class="card"><div class="ic">▭▭</div><b>Effects for each screen</b><p>Snow on your laptop, rain on your monitor. Pick a screen at the top of the Effects page, or copy one screen's look to the others.</p></div>
+      <div class="card"><div class="ic">☂&#xFE0E;</div><b>Rain that knows your windows</b><p>Rain on Glass now runs down the edges of your open windows, and heavier rain makes bigger splashes.</p></div>
+      <div class="card"><div class="ic">✉&#xFE0E;</div><b>Updates and feedback</b><p>Dewdesk checks once a day for a new version and shows it in the menu bar panel. Send Feedback goes straight to me.</p></div>
+    </div>
+    <div class="alsonew rv">
+      <b>Also</b><span>New menu bar icon</span><span>Clearer panel buttons</span><span>Pets dropped in the Pets folder appear straight away</span><span class="fix">Open Dewdesk and Stage Manager</span>
+    </div>
+    <details class="earlier">
+      <summary>Earlier versions</summary>
+      <dl class="ver">
+        <dt>0.1.1 · 23 Nov 2026</dt><dd>Fixed: the wallpaper could go black for a second when switching apps.</dd>
+        <dt>0.1.0 · 19 Nov 2026</dt><dd>First public release: live video wallpapers, real-time effects, free NASA and ESO videos, Lock Screen video and clock, screen saver, playlists and Dewy.</dd>
+      </dl>
+    </details>
+  </section>
 
   <section id="features">
     <div class="sec-head rv">
