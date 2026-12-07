@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pratyush-iitb.com/dewdesk/">
+  <a href="https://dewdesk.pratyush-iitb.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="img/icon-dark.png">
       <img src="img/icon-light.png" width="112" alt="Dewdesk icon">
@@ -13,9 +13,9 @@
 Live video wallpapers, real-time weather effects, a video on your Lock Screen and a little dewdrop friend who walks along your windows.</p>
 
 <p align="center">
-  <a href="https://github.com/pratyushiitbombay/dewdesk/releases/latest/download/Dewdesk.dmg"><b>⬇ Download for Mac</b></a>
+  <a href="https://dewdesk.pratyush-iitb.com/download"><b>⬇ Download for Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://pratyush-iitb.com/dewdesk/">Website</a>
+  <a href="https://dewdesk.pratyush-iitb.com/">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/pratyushiitbombay/dewdesk/releases">All releases</a>
 </p>
@@ -46,18 +46,18 @@ Live video wallpapers, real-time weather effects, a video on your Lock Screen an
 
 ## Install
 
-1. [Download Dewdesk.dmg](https://github.com/pratyushiitbombay/dewdesk/releases/latest/download/Dewdesk.dmg), open it and drag Dewdesk into Applications.
+1. [Download Dewdesk.dmg](https://dewdesk.pratyush-iitb.com/download), open it and drag Dewdesk into Applications.
 2. Double-click Dewdesk. macOS says it can't check the app: click **Done**.
 3. Open **System Settings ▸ Privacy & Security** and click **Open Anyway** next to "Dewdesk was blocked".
 4. Confirm with your Mac password. Dewy hops onto your desktop.
 
-Dewdesk is a free hobby project, so it isn't signed with a paid Apple developer account. You approve it once; after that it opens normally. The [website](https://pratyush-iitb.com/dewdesk/#install) shows each step with pictures.
+Dewdesk is a free hobby project, so it isn't signed with a paid Apple developer account. You approve it once; after that it opens normally. The [website](https://dewdesk.pratyush-iitb.com/#install) shows each step with pictures.
 
 ## Privacy
 
-No accounts, analytics or tracking. Your videos stay on your Mac. It only goes online for what you ask: weather (if you set a city), and NASA and ESO videos while you browse them. Details on the [website](https://pratyush-iitb.com/dewdesk/#privacy).
+No accounts, analytics or tracking. Your videos stay on your Mac. It only goes online for what you ask: weather (if you set a city), and NASA and ESO videos while you browse them. Details on the [website](https://dewdesk.pratyush-iitb.com/#privacy).
 
 ---
 
-This repository holds the website and the downloads; the app's code is private. Videos shown are by ESO and NASA ([credits](https://pratyush-iitb.com/dewdesk/#credits)).
+This repository holds the website and the downloads; the app's code is private. Videos shown are by ESO and NASA ([credits](https://dewdesk.pratyush-iitb.com/#credits)).
 Made by **[Pratyush](https://pratyush-iitb.com/)**. More of my projects are on my portfolio.
