@@ -40,14 +40,14 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
   </header>
 
   <div class="hero" id="top">
-    <a class="newpill" href="#new"><b>New</b><span>Version 0.1.2: add videos from any website →</span></a>
+    <a class="newpill" href="#new"><b>New</b><span>Version 0.1.3: meet the new Dewy →</span></a>
     <h1><span class="w" style="--i:0">Your</span> <span class="w" style="--i:1">desktop,</span> <span class="w" style="--i:2"><em>alive.</em></span></h1>
     <p class="lede">Live video wallpapers, real-time weather and a little friend, right on your desktop.</p>
     <div class="cta">
       <a class="btn main" id="dlBtn" href="https://dewdesk.pratyush-iitb.com/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M5 21h14"/></svg>Download for Mac</a>
       <a class="btn ghost" href="#install">How to open it</a>
     </div>
-    <div class="facts"><span>Free</span><span>macOS 14 Sonoma or later</span><span>9 MB</span></div>
+    <div class="facts"><span>Free</span><span>macOS 14 Sonoma or later</span><span>13 MB</span></div>
 
     <div class="hero-macs">
       <figure class="mac std"><div class="screen"><div class="desk"></div><div class="menubar"><b>Dewdesk</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span class="r"><img src="img/menubar-glyph.svg" alt=""><img src="img/menubar-battery.svg" alt="" class="bat"><img src="img/menubar-wifi.svg" alt=""><span>Sat 12 Dec 9:41</span></span></div>
@@ -61,38 +61,37 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
 
   <section id="new">
     <div class="sec-head rv">
-      <div class="kicker">Version 0.1.2 · December 2026</div>
+      <div class="kicker">Version 0.1.3 · December 2026</div>
       <h2>What's new</h2>
-      <p class="muted">Wallpapers from anywhere on the web, a look for every screen, and rain that finally notices your windows.</p>
+      <p class="muted">Dewy is all new: a little drop of night sky who changes with the weather.</p>
     </div>
     <div class="bento rv">
-      <article class="bcard big">
+      <article class="bcard big stack">
         <div class="txt"><span class="tag">Biggest update</span>
-        <h3>Grab a wallpaper from any website</h3>
-        <p>Paste a link. Dewdesk finds the videos on the page and adds the one you pick to your Library.</p></div>
-        <div class="pic"><img class="only-light" src="img/new/addlink-light.png" alt="The Add from Link box with a pasted web page link" loading="lazy"><img class="only-dark" src="img/new/addlink-dark.png" alt="" loading="lazy"></div>
+        <h3>Dewy carries the sky inside</h3>
+        <p>Rainy when it rains, snowy when it snows, a sunrise in the morning, northern lights when your aurora is on. The rest of the time, a starry night.</p></div>
+        <div class="pic skies"><img src="img/new/skies.webp" width="1120" height="300" alt="Five Dewys side by side: rainy, sunrise, night sky, northern lights and snowy with a white hat" loading="lazy"></div>
       </article>
       <article class="bcard">
-        <h3>Each screen, its own weather</h3>
-        <p>Snow on your laptop, rain on your monitor. Or copy one screen's look to the rest.</p>
-        <div class="pic"><img class="only-light" src="img/new/screens-light.png" alt="Screen picker on the Effects page: All Screens, Studio Display, MacBook Pro" loading="lazy"><img class="only-dark" src="img/new/screens-dark.png" alt="" loading="lazy"></div>
+        <h3>Livelier than ever</h3>
+        <p>Dewy looks where it's going, waves back when you double-click, and nods off when you're away.</p>
+        <div class="pic wavepic"><canvas class="pet" id="wavePet" width="96" height="116" role="img" aria-label="Dewy waving"></canvas></div>
       </article>
       <article class="bcard">
-        <h3>Rain that knows your windows</h3>
-        <p>Drops gather on window edges and run down the sides. Heavier rain, bigger splashes.</p>
-        <div class="pic rainwin" aria-hidden="true"><div class="win"><i></i><i></i><i></i></div>
-          <b style="--x:14%;--d:0s"></b><b style="--x:33%;--d:1.1s"></b><b style="--x:58%;--d:.5s"></b><b style="--x:74%;--d:1.6s"></b><b style="--x:86%;--d:.9s"></b></div>
+        <h3>A new face in your Dock</h3>
+        <p>The app icon has the new Dewy too, peeking over your screen. One for light, one for dark.</p>
+        <div class="pic icons"><img src="img/icon-light.png" alt="Light app icon" loading="lazy"><img src="img/icon-dark.png" alt="Dark app icon" loading="lazy"></div>
       </article>
       <article class="bcard wide">
         <div>
-          <h3>Updates, built in</h3>
-          <p>Dewdesk checks once a day and tells you in the menu bar when a new version is out. Send Feedback reaches me directly.</p>
+          <h3>Follow the weather, or pick a favourite</h3>
+          <p>Automatic matches your effects and the time of day. Set your city and it follows the real weather outside.</p>
         </div>
-        <div class="pic"><img class="only-light" src="img/new/update-light.png" alt="Menu bar panel banner: Dewdesk 0.1.2 is out, with a Download button" loading="lazy"><img class="only-dark" src="img/new/update-dark.png" alt="" loading="lazy"></div>
+        <div class="pic"><img class="only-light" src="img/new/sky-light.png" alt="Dewy's Sky on the Desktop Pets page: Automatic, Night Sky, Rainy, Sunrise, Northern Lights and Snowy" loading="lazy"><img class="only-dark" src="img/new/sky-dark.png" alt="" loading="lazy"></div>
       </article>
     </div>
-    <div class="plus rv"><b>Plus</b><span>New menu bar icon</span><span>Clearer panel buttons</span><span>Pets appear as soon as you drop them in</span><span>Fixed: Open Dewdesk with Stage Manager</span></div>
-    <p class="upgrade rv">On 0.1.1? <a href="https://dewdesk.pratyush-iitb.com/download">Download this version</a> once; after that, Dewdesk tells you about new ones.</p>
+    <div class="plus rv"><b>Plus</b><span>Fixed: NASA videos in Discover</span></div>
+    <p class="upgrade rv">Already have Dewdesk? <a href="https://dewdesk.pratyush-iitb.com/download">Download this version</a> and drag it into Applications over the old one.</p>
   </section>
 
   <section id="features">
@@ -112,12 +111,12 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
         <div class="step on" data-i="0"><span class="num">01</span><h3>Weather, nature and light, drawn live</h3><p class="muted">Rain on glass, snow, aurora, fireflies and more, drawn live over any video. Pick a preset like Hanami or Monsoon, or tune every slider.</p><div class="chips"><span>Rain on Glass</span><span>Aurora</span><span>Fireflies</span><span>Snow</span><span>Petals</span></div></div>
         <div class="step" data-i="1"><span class="num">02</span><h3>Free 4K space videos, credits saved</h3><p class="muted">Browse NASA and ESO footage inside the app and download it in one click. Every video keeps its credit, effects, fit and speed.</p></div>
         <div class="step" data-i="2"><span class="num">03</span><h3>Your video on the Lock Screen</h3><p class="muted">Put any video from your library on the macOS Lock Screen, add your own text and restyle the clock. <span class="ui">Lock Now</span> shows it straight away.</p></div>
-        <div class="step" data-i="3"><span class="num">04</span><h3>A little friend on your desktop</h3><p class="muted">Dewy walks along your screen, climbs your windows and naps when you're away. Bring in more pets any time.</p><div class="chips"><span>Click: jump</span><span>Stroke: hearts</span><span>Drag: pick up and throw</span></div></div>
+        <div class="step" data-i="3"><span class="num">04</span><h3>A little friend on your desktop</h3><p class="muted">Dewy walks along your screen, climbs your windows, changes with the weather and naps when you're away. Bring in more pets any time.</p><div class="chips"><span>Click: jump</span><span>Stroke: hearts</span><span>Drag: pick up and throw</span></div></div>
         <div class="step" data-i="4"><span class="num">05</span><h3>Every display, its own look</h3><p class="muted">Same video on all, a different one on each, or one spanning across. Effects can differ per screen too.</p></div>
       </div>
       <div class="stage" aria-hidden="false">
         <div class="stage-in">
-          <figure class="mac mbp s-one"><div class="screen"><div class="desk"></div><div class="menubar"><b>Dewdesk</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span class="r"><img src="img/menubar-glyph.svg" alt=""><img src="img/menubar-battery.svg" alt="" class="bat"><img src="img/menubar-wifi.svg" alt=""><span>Sat 12 Dec 9:41</span></span></div><div class="dock" aria-hidden="true"><img src="img/dock/files.svg" alt=""><img src="img/dock/browser.svg" alt=""><img src="img/dock/mail.svg" alt=""><img src="img/dock/music.svg" alt=""><img src="img/dock/photos.svg" alt=""><img src="img/dock/calendar.svg" alt=""><img src="img/dock/settings.svg" alt=""><img src="img/icon-light.png" alt="" class="app"><hr><img src="img/dock/trash.svg" alt=""></div><img class="win on" data-i="0" src="img/05-effects.jpg" alt="Effects page with an aurora over the night sky and a list of weather, nature and light effects" loading="lazy"><img class="win" data-i="1" src="img/02-now-playing.jpg" alt="Now Playing page with the current video, the queue of NASA and ESO videos, and fit settings" loading="lazy"><img class="win" data-i="2" src="img/08-lock-screen-video.jpg" alt="Lock Screen Video page previewing a NASA ocean-currents map with the clock and text looks" loading="lazy"><img class="win" data-i="3" src="img/07-desktop-pets.jpg" alt="Desktop Pets page with Dewy on the stage and in the Characters list" loading="lazy"></div><img class="frame f-silver" src="img/macbook-silver.png" alt="" loading="lazy"><img class="frame f-black" src="img/macbook-black.png" alt="" loading="lazy"></figure>
+          <figure class="mac mbp s-one"><div class="screen"><div class="desk"></div><div class="menubar"><b>Dewdesk</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span class="r"><img src="img/menubar-glyph.svg" alt=""><img src="img/menubar-battery.svg" alt="" class="bat"><img src="img/menubar-wifi.svg" alt=""><span>Sat 12 Dec 9:41</span></span></div><div class="dock" aria-hidden="true"><img src="img/dock/files.svg" alt=""><img src="img/dock/browser.svg" alt=""><img src="img/dock/mail.svg" alt=""><img src="img/dock/music.svg" alt=""><img src="img/dock/photos.svg" alt=""><img src="img/dock/calendar.svg" alt=""><img src="img/dock/settings.svg" alt=""><img src="img/icon-light.png" alt="" class="app"><hr><img src="img/dock/trash.svg" alt=""></div><img class="win on" data-i="0" src="img/05-effects.jpg" alt="Effects page with an aurora over the night sky and a list of weather, nature and light effects" loading="lazy"><img class="win" data-i="1" src="img/02-now-playing.jpg" alt="Now Playing page with the current video, the queue of NASA and ESO videos, and fit settings" loading="lazy"><img class="win" data-i="2" src="img/08-lock-screen-video.jpg" alt="Lock Screen Video page previewing a NASA ocean-currents map with the clock and text looks" loading="lazy"><img class="win" data-i="3" src="img/07-desktop-pets.jpg" alt="Desktop Pets page with Dewy in northern lights colours and the row of skies to choose from" loading="lazy"></div><img class="frame f-silver" src="img/macbook-silver.png" alt="" loading="lazy"><img class="frame f-black" src="img/macbook-black.png" alt="" loading="lazy"></figure>
           <div class="duo s-two">
           <figure class="mac std"><div class="screen"><div class="desk"></div><div class="menubar"><b>Dewdesk</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span class="r"><img src="img/menubar-glyph.svg" alt=""><img src="img/menubar-battery.svg" alt="" class="bat"><img src="img/menubar-wifi.svg" alt=""><span>Sat 12 Dec 9:41</span></span></div><div class="dock" aria-hidden="true"><img src="img/dock/files.svg" alt=""><img src="img/dock/browser.svg" alt=""><img src="img/dock/mail.svg" alt=""><img src="img/dock/music.svg" alt=""><img src="img/dock/photos.svg" alt=""><img src="img/dock/calendar.svg" alt=""><img src="img/dock/settings.svg" alt=""><img src="img/icon-light.png" alt="" class="app"><hr><img src="img/dock/trash.svg" alt=""></div><img class="win" src="img/02-now-playing.jpg" alt="Now Playing page on a Studio Display" loading="lazy"></div><img class="frame" src="img/studio-display.png" alt="" loading="lazy"></figure>
           <figure class="mac mbp"><div class="screen"><div class="desk"></div><div class="menubar"><b>Dewdesk</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span class="r"><img src="img/menubar-glyph.svg" alt=""><img src="img/menubar-battery.svg" alt="" class="bat"><img src="img/menubar-wifi.svg" alt=""><span>Sat 12 Dec 9:41</span></span></div><div class="dock" aria-hidden="true"><img src="img/dock/files.svg" alt=""><img src="img/dock/browser.svg" alt=""><img src="img/dock/mail.svg" alt=""><img src="img/dock/music.svg" alt=""><img src="img/dock/photos.svg" alt=""><img src="img/dock/calendar.svg" alt=""><img src="img/dock/settings.svg" alt=""><img src="img/icon-light.png" alt="" class="app"><hr><img src="img/dock/trash.svg" alt=""></div></div><img class="frame f-silver" src="img/macbook-silver.png" alt="" loading="lazy"><img class="frame f-black" src="img/macbook-black.png" alt="" loading="lazy"></figure>
@@ -178,7 +177,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
         <ul class="plist">
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.2 7 9.5 4-1.3 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>No tracking in the app</b><p>No accounts, no analytics, nothing phoning home.</p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><b>A simple visit counter</b><p>This website counts visits and downloads as daily totals. No cookies, no IP addresses kept.</p></div></li>
-          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 17z"/></svg></span><div><b>Weather, if you ask</b><p>Only when you set a city: its name and rounded coordinates go to Open-Meteo.</p></div></li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 17z"/></svg></span><div><b>Weather, if you ask</b><p>Only when you set a city: its name and rounded coordinates go to Open-Meteo, for your effects and Dewy's sky.</p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>Discover, while you use it</b><p>Searches go to NASA and ESO, and the videos come from them.</p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6" cy="6.5" r=".5" fill="currentColor"/></svg></span><div><b>Windows, never their content</b><p>Effects and pets know where windows are, not what's in them. No Screen Recording permission.</p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><b>Calendar stays on your Mac</b><p>Only if you turn on the clock's calendar line. Events are read on your Mac and never sent.</p></div></li>
@@ -195,8 +194,8 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
           <dl class="req">
             <dt>Mac</dt><dd>Apple silicon, M1 or later</dd>
             <dt>macOS</dt><dd>14 Sonoma or later</dd>
-            <dt>Version</dt><dd>0.1.2</dd>
-            <dt>Size</dt><dd>9 MB</dd>
+            <dt>Version</dt><dd>0.1.3</dd>
+            <dt>Size</dt><dd>13 MB</dd>
             <dt>Price</dt><dd>Free</dd>
           </dl>
           <a class="btn main" href="https://dewdesk.pratyush-iitb.com/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M5 21h14"/></svg>Download for Mac</a>
@@ -262,8 +261,8 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
   /* ---------- Dewy sprites ---------- */
-  var A = {"idle":{"d":150,"f":[[0,0],[120,0],[240,0],[360,0],[480,0],[600,0],[720,0],[840,0],[960,0],[1080,0],[1200,0],[1320,0],[1440,0],[1560,0],[1680,0],[1800,0]]},"idle_look":{"d":125,"f":[[0,145],[120,145],[240,145],[360,145],[480,145],[600,145],[720,145],[840,145],[960,145],[1080,145],[1200,145],[1320,145],[1440,145],[1560,145],[1680,145],[1800,145],[0,290],[120,290],[240,290],[360,290],[480,290],[600,290],[720,290],[840,290]]},"walk":{"d":75,"f":[[960,290],[1080,290],[1200,290],[1320,290],[1440,290],[1560,290],[1680,290],[1800,290]]},"sit":{"d":180,"f":[[0,435],[120,435],[240,435],[360,435],[480,435],[600,435],[720,435],[840,435],[960,435],[1080,435],[1200,435],[1320,435],[1440,435],[1560,435],[1680,435],[1800,435]]},"sleep":{"d":160,"f":[[0,580],[120,580],[240,580],[360,580],[480,580],[600,580],[720,580],[840,580],[960,580],[1080,580],[1200,580],[1320,580],[1440,580],[1560,580],[1680,580],[1800,580],[0,725],[120,725],[240,725],[360,725],[480,725],[600,725],[720,725],[840,725]]},"happy":{"d":83,"f":[[0,870],[120,870],[240,870],[360,870],[480,870],[600,870],[720,870],[840,870],[960,870],[1080,870],[1200,870],[1320,870]]},"air":{"d":60,"f":[[480,1015],[600,1015],[720,1015],[840,1015],[960,1015],[1080,1015]]}};
-  var sheet = new Image(); sheet.src = 'img/dewy-sheet.png';
+  var A = {"idle":{"d":150,"f":[[0,0],[120,0],[240,0],[360,0],[480,0],[600,0],[720,0],[840,0],[960,0],[1080,0],[1200,0],[1320,0],[1440,0],[1560,0],[1680,0],[1800,0]]},"idle_look":{"d":125,"f":[[0,145],[120,145],[240,145],[360,145],[480,145],[600,145],[720,145],[840,145],[960,145],[1080,145],[1200,145],[1320,145],[1440,145],[1560,145],[1680,145],[1800,145],[0,290],[120,290],[240,290],[360,290],[480,290],[600,290],[720,290],[840,290]]},"walk":{"d":75,"f":[[960,290],[1080,290],[1200,290],[1320,290],[1440,290],[1560,290],[1680,290],[1800,290]]},"sit":{"d":180,"f":[[0,435],[120,435],[240,435],[360,435],[480,435],[600,435],[720,435],[840,435],[960,435],[1080,435],[1200,435],[1320,435],[1440,435],[1560,435],[1680,435],[1800,435]]},"sleep":{"d":160,"f":[[0,580],[120,580],[240,580],[360,580],[480,580],[600,580],[720,580],[840,580],[960,580],[1080,580],[1200,580],[1320,580],[1440,580],[1560,580],[1680,580],[1800,580],[0,725],[120,725],[240,725],[360,725],[480,725],[600,725],[720,725],[840,725]]},"wake":{"d":90,"f":[[960,725],[1080,725],[1200,725],[1320,725],[1440,725],[1560,725],[1680,725],[1800,725]]},"happy":{"d":83,"f":[[0,870],[120,870],[240,870],[360,870],[480,870],[600,870],[720,870],[840,870],[960,870],[1080,870],[1200,870],[1320,870]]},"dangle":{"d":100,"f":[[1440,870],[1560,870],[1680,870],[1800,870],[0,1015],[120,1015],[240,1015],[360,1015]]},"air":{"d":60,"f":[[480,1015],[600,1015],[720,1015],[840,1015],[960,1015],[1080,1015]]},"wave":{"d":90,"f":[[1200,1015],[1320,1015],[1440,1015],[1560,1015],[1680,1015],[1800,1015],[0,1160],[120,1160],[240,1160],[360,1160],[480,1160],[600,1160]]}};
+  var sheet = new Image(); sheet.src = 'img/dewy-night-sheet.webp';
   function Pet(cv, anim) { this.cv = cv; this.ctx = cv.getContext('2d'); this.play(anim); }
   Pet.prototype.play = function (name, then) { this.anim = name; this.i = 0; this.t = 0; this.then = then || null; };
   Pet.prototype.step = function (dt) {
@@ -271,7 +270,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
     while (this.t >= a.d) { this.t -= a.d; this.i++; if (this.i >= a.f.length) { if (this.then) { var n = this.then; this.then = null; this.play(n); a = A[this.anim]; } else this.i = 0; } }
     if (!sheet.complete) return; var f = a.f[this.i]; this.ctx.clearRect(0, 0, 96, 116); this.ctx.drawImage(sheet, f[0], f[1], 120, 145, 0, 0, 96, 116);
   };
-  var hero = new Pet(document.getElementById('heroPet'), 'walk'), sit = new Pet(document.getElementById('sitPet'), 'sit'), nap = new Pet(document.getElementById('sleepPet'), 'sleep');
+  var hero = new Pet(document.getElementById('heroPet'), 'walk'), sit = new Pet(document.getElementById('sitPet'), 'sit'), nap = new Pet(document.getElementById('sleepPet'), 'sleep'), wave = new Pet(document.getElementById('wavePet'), 'idle');
   var heroEl = hero.cv, x = 10, dir = 1, mode = 'walk', modeT = 7000;
   function hop() { if (!body.classList.contains('fx-dewy') && hero.anim !== 'walk') return; mode = 'stop'; modeT = 1600; hero.play('happy', 'idle'); }
   heroEl.addEventListener('click', function (e) { e.stopPropagation(); mode = 'stop'; modeT = 1400; hero.play('air', 'happy'); setTimeout(function () { hero.play('happy', 'idle'); }, 360); });
@@ -287,8 +286,9 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
       x += dir * dt * 0.022; if (x > w) { x = w; dir = -1; } if (x < 0) { x = 0; dir = 1; }
       if (modeT <= 0) { mode = 'rest'; modeT = 4200; hero.play(Math.random() < .5 ? 'sit' : 'idle_look'); }
     } else if (modeT <= 0) { mode = 'walk'; modeT = 6000 + Math.random() * 5000; hero.play('walk'); if (Math.random() < .5) dir = -dir; }
-    heroEl.style.transform = 'translateX(' + x + 'px)';
+    heroEl.style.transform = 'translateX(' + x + 'px) scaleX(' + dir + ')';   // Dewy looks the way it walks
     hero.step(reduce ? 0 : dt); sit.step(reduce ? 0 : dt); nap.step(reduce ? 0 : dt);
+    if (wave.anim === 'idle' && wave.i === 15) wave.play('wave', 'idle'); wave.step(reduce ? 0 : dt);
     texture(now, dt);
     requestAnimationFrame(frame);
   }

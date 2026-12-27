@@ -30,7 +30,7 @@ Live video wallpapers, real-time weather effects, a video on your Lock Screen an
 - **Weather, nature and light, drawn live.** Rain on glass, snow, fog, lightning, petals, fireflies, aurora, bokeh and more. Pick a preset like Hanami, Monsoon or Northern Lights, or tune every slider.
 - **Free 4K space videos.** Browse NASA and ESO videos inside the app and download them in one click, credits saved.
 - **Your video on the Lock Screen**, with your own text and a restyled clock.
-- **A little friend on your desktop.** Dewy walks along your screen, climbs your windows, naps when you're away and wakes up when you're back. Bring in more sprite pets too.
+- **A little friend on your desktop.** Dewy carries a little sky inside that follows the weather, walks along your screen, climbs your windows and naps when you're away. Bring in more sprite pets too.
 - **And more:** screen saver, automation by time of day, weather and season, playlists, every display, battery-smart modes, photo to live wallpaper, and a menu bar panel.
 
 <table>
@@ -55,7 +55,7 @@ Dewdesk is a free hobby project, so it isn't signed with a paid Apple developer 
 
 ## Privacy
 
-No accounts, analytics or tracking. Your videos stay on your Mac. It only goes online for what you ask: weather (if you set a city), and NASA and ESO videos while you browse them. Details on the [website](https://dewdesk.pratyush-iitb.com/#privacy).
+No accounts, analytics or tracking. Your videos stay on your Mac. It only goes online for what you ask: weather for effects and Dewy (if you set a city), and NASA and ESO videos while you browse them. Details on the [website](https://dewdesk.pratyush-iitb.com/#privacy).
 
 ---
 
