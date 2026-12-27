@@ -141,7 +141,7 @@ body.fx-loop .loop { display: block }
 .mac.std { aspect-ratio: 1961 / 1510 }
 .mac.std .screen { left: 2.142%; top: 2.914%; width: 95.614%; height: 69.868% }
 .mac.std::after { left: 28%; right: 28%; bottom: -1% }
-.mac .desk { position: absolute; inset: -8%; background: url(img/hero-clean.jpg) center / cover; animation: drift 18s ease-in-out infinite alternate; will-change: transform }
+.mac .desk { position: absolute; inset: -8%; background: url(img/hero-clean.jpg?v=338096eb) center / cover; animation: drift 18s ease-in-out infinite alternate; will-change: transform }
 .mac.std .desk { background-position: center 75% }
 @keyframes drift { from { transform: translate(-4%, -1.5%) scale(1) } to { transform: translate(4%, 1.5%) scale(1.09) } }
 .mac .screen::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
@@ -292,11 +292,10 @@ body:not(.fx-dewy) .lc-nap .zz, body:not(.fx-dewy) #sleepPet { display: none }
 .bcard.wide .pic { margin-top: 0 }
 .bcard .skies { padding: 10px 16px 14px; background: linear-gradient(#cfdcff, #ffe6da) } :root[data-theme="dark"] .bcard .skies { background: linear-gradient(#17123a, #3a2b66) }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bcard .skies { background: linear-gradient(#17123a, #3a2b66) } }
-.bcard.big.stack { grid-template-columns: 1fr; gap: 18px } .bcard.big.stack p { max-width: 64ch } .bcard.wide { grid-template-columns: .8fr 1.2fr }
-@media (max-width: 860px) { .bcard.wide { grid-template-columns: 1fr } }
+.bcard.big.stack, .bcard.wide.stack { grid-template-columns: minmax(0, 1fr); gap: 18px } .bcard.stack p { max-width: 64ch }
 .bcard .wavepic, .bcard .icons { height: 132px; display: flex; justify-content: center; align-items: center; gap: 22px; background: var(--dew-soft) }
-.bcard .wavepic { align-items: flex-end; padding-bottom: 6px } .bcard .wavepic canvas { position: static; width: 96px; height: 116px }
-.bcard .icons img { width: 88px; height: 88px; border-radius: 20px }
+.bcard .wavepic { height: 180px; align-items: flex-end; justify-content: flex-start; padding-bottom: 8px } .bcard .wavepic canvas { position: static; flex: none; width: 104px; height: 126px; cursor: pointer; will-change: transform }
+.bcard .icons { height: 180px } .bcard .icons img { width: 116px; height: 116px; border-radius: 26px }
 .plus { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
 .plus > b { font: 600 15px var(--f-display); margin-right: 4px }
 .plus span { font-size: 14px; padding: 4px 12px; border-radius: 999px; background: var(--dew-soft) }
