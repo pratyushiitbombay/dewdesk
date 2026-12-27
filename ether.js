@@ -49,7 +49,7 @@ void main(){
   var time = 0, clock = 0, intro = 0, last = 0, lastDraw = 0, raf = 0, onScreen = true;
   var mouse = { x: 0, y: 0, s: 0, t: 0, dx: 0, dy: 0, lx: 0, ly: 0, has: false };
   function resize() {
-    var m = document.querySelector('.hero-macs'), h = m ? m.getBoundingClientRect().bottom + scrollY + 60 : 900;
+    var m = [].filter.call(document.querySelectorAll('.hero-macs, .phones'), function (e) { return e.offsetParent; })[0], h = m ? m.getBoundingClientRect().bottom + scrollY + 60 : 900;
     cv.style.height = h + 'px'; cv.width = innerWidth; cv.height = Math.round(h); gl.viewport(0, 0, cv.width, cv.height);
   }
   function draw() {

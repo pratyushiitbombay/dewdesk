@@ -340,3 +340,56 @@ nav a[aria-current="page"] { color: var(--ink); font-weight: 600 }
 #etherCv { position: absolute; left: 0; top: 0; width: 100%; pointer-events: none; z-index: 0;
   -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent) }
 body.ether-on .sky .glow { opacity: 0 }
+
+/* ---------- Mac | Android views (like Toneshop's site): <html> class v-mac / v-android; no script = Mac ---------- */
+html:not(.v-android) .for-android, .v-android .for-mac { display: none !important }
+.switch { display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass); margin-left: 4px }
+.top nav .switch a { padding: 4px 12px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--muted) }
+.top nav .switch a[aria-current="page"] { background: var(--ink); color: var(--bg) }
+.top nav { align-items: center }
+@media (max-width: 640px) { .top nav { display: flex } .top nav > a { display: none } .switch { margin: 0 } }
+/* the Mac hero's Android button: second, and as bright as the main one */
+.btn.soft { background: var(--dew-soft); color: var(--dew); border: 1px solid color-mix(in srgb, var(--dew) 35%, transparent) }
+.btn.soft:hover { background: var(--dew); color: #fff }
+
+/* Android hero: three phones, the home screen in front */
+.ahero .a-txt { display: grid; justify-items: center; gap: 22px }
+.phone { position: relative; margin: 0; border-radius: 34px; padding: 7px; background: #0d0a14; box-shadow: var(--shadow), inset 0 0 0 1.5px #3b3450 }
+.phone img { display: block; width: 100%; height: auto; border-radius: 28px }
+.phones { position: relative; display: flex; justify-content: center; align-items: flex-end; margin-top: 40px; height: clamp(440px, 52vw, 600px) }
+.phones .phone { width: auto; height: 100% }
+.phones .phone img { width: auto; height: 100% }
+.phones .mid { z-index: 2 }
+.phones .side { height: 86%; opacity: .96 }
+.phones .l { transform: translateX(14%) rotate(-6deg); transform-origin: bottom right }
+.phones .r { transform: translateX(-14%) rotate(6deg); transform-origin: bottom left }
+.ahero .caption { margin-top: 4px; font-style: italic }
+@media (max-width: 640px) { .phones { height: 430px } .phones .side { height: 78% } .phones .l { transform: translateX(34%) rotate(-7deg) } .phones .r { transform: translateX(-34%) rotate(7deg) } }
+
+/* Android features: three screenshots with captions, then small cards */
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px }
+.shots figure { margin: 0; display: grid; gap: 16px; justify-items: center; text-align: center }
+.shots .phone { width: min(260px, 100%) }
+.shots figcaption { font-size: 15px; color: var(--muted); max-width: 26ch }
+.shots figcaption b { display: block; color: var(--ink); font: 600 18px var(--f-display); margin-bottom: 4px }
+@media (max-width: 760px) { .shots { grid-template-columns: 1fr; gap: 40px } .shots .phone { width: 240px } }
+.agrid { margin-top: 56px }
+
+/* Android install: example of Android's message, QR for computers, cross-link */
+.droid { max-width: 360px; margin: 10px auto 0; padding: 22px 24px 16px; border-radius: 28px; background: #2b2930; color: #e6e0e9; font-family: Roboto, system-ui, sans-serif; box-shadow: var(--shadow) }
+.droid b { display: block; font-size: 20px; font-weight: 500; margin-bottom: 10px }
+.droid p { font-size: 14.5px; line-height: 1.45; color: #cac4d0 }
+.droid .btns { display: flex; justify-content: flex-end; gap: 26px; margin-top: 20px; font-size: 14.5px; font-weight: 500; color: #d0bcff }
+.droid .btns .hi { outline: 2px solid #d0bcff; outline-offset: 7px; border-radius: 4px }
+.dialog-cap { text-align: center; font-size: 14px; margin-top: 14px }
+.scan { display: flex; gap: 16px; align-items: center; max-width: 360px; margin: 30px auto 0; padding: 16px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); font-size: 15px; color: var(--muted) }
+.scan img { flex: none; background: #fff; padding: 6px; border-radius: 10px }
+.scan b { display: block; color: var(--ink); font-family: var(--f-display); font-weight: 600 }
+.is-android .scan { display: none }
+.cross { margin-top: 48px; display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 18px 22px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface) }
+.phones { overflow-x: clip; overflow-y: visible; overflow-clip-margin: 40px }
+@media (max-width: 640px) { .phones { margin-inline: -16px; overflow-clip-margin: 0 } }
+@media (max-width: 640px) { .hdl { padding: 9px } .hdl span { display: none } .top nav .switch a { padding: 4px 10px; font-size: 13px } }
+.ahero { grid-template-columns: minmax(0, 1fr) } .phones { width: 100%; min-width: 0 }
+@media (max-width: 640px) { .top { gap: 8px } .top .tools { gap: 6px } .brand { font-size: 20px; gap: 8px } .brand img { width: 30px; height: 30px } }
+#android-install ol.steps { margin-top: 22px }
