@@ -46,7 +46,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
   </header>
 
   <div class="hero for-mac" id="top">
-    <a class="newpill" href="#new"><b>New</b><span>Version 0.1.3: meet the new Dewy →</span></a>
+    <a class="newpill" href="#new"><b>New</b><span>Version 0.1.4: smoother wallpapers →</span></a>
     <h1><span class="w" style="--i:0">Your</span> <span class="w" style="--i:1">desktop,</span> <span class="w" style="--i:2"><em>alive.</em></span></h1>
     <p class="lede">Live video wallpapers, real-time weather and a little friend, right on your desktop.</p>
     <div class="cta">
@@ -110,36 +110,24 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
 
   <section id="new" class="for-mac">
     <div class="sec-head rv">
-      <div class="kicker">Version 0.1.3 · December 2026</div>
+      <div class="kicker">Version 0.1.4 · December 2026</div>
       <h2>What's new</h2>
-      <p class="muted">Dewy is all new: a little drop of night sky who changes with the weather.</p>
+      <p class="muted">Smoother wallpapers, and pets that know when to step aside.</p>
     </div>
     <div class="bento rv">
       <article class="bcard big stack">
-        <div class="txt"><span class="tag">Biggest update</span>
-        <h3>Dewy carries the sky inside</h3>
-        <p>Rainy when it rains, snowy when it snows, a sunrise in the morning, northern lights when your aurora is on. The rest of the time, a starry night.</p></div>
-        <div class="pic skies"><img src="img/new/skies.webp?v=9c22a826" width="1120" height="300" alt="Five Dewys side by side: rainy, sunrise, night sky, northern lights and snowy with a white hat" loading="lazy"></div>
+        <div class="txt"><span class="tag">New</span>
+        <h3>Pets step aside in full screen</h3>
+        <p>They hide while you watch a video, code or play a game, and stay while you read or browse. Prefer it another way? Choose Always or Never.</p></div>
+        <div class="pic"><img class="only-light" src="img/new/fullscreen-light.png?v=37f854a4" width="1408" height="297" alt="Desktop Pets settings: In full screen, hide pets, set to For videos and coding" loading="lazy"><img class="only-dark" src="img/new/fullscreen-dark.png?v=99ae8567" width="1408" height="297" alt="" loading="lazy"></div>
       </article>
       <article class="bcard">
-        <h3>Livelier than ever</h3>
-        <p>Dewy looks where it's going, waves back when you double-click, and nods off when you're away.</p>
-        <div class="pic wavepic"><canvas class="pet" id="wavePet" width="120" height="145" role="img" title="Click Dewy" aria-label="Dewy running, jumping and waving"></canvas></div>
-      </article>
-      <article class="bcard">
-        <h3>A new face in your Dock</h3>
-        <p>The app icon has the new Dewy too, peeking over your screen. One for light, one for dark.</p>
-        <div class="pic icons"><img src="img/icon-light.png?v=9d431181" alt="Light app icon" loading="lazy"><img src="img/icon-dark.png?v=9b3af642" alt="Dark app icon" loading="lazy"></div>
-      </article>
-      <article class="bcard wide stack">
-        <div>
-          <h3>Follow the weather, or pick a favourite</h3>
-          <p>Automatic matches your effects and the time of day. Set your city and it follows the real weather outside.</p>
-        </div>
-        <div class="pic"><img class="only-light" src="img/new/sky-light.png?v=90b75434" alt="Dewy's Sky on the Desktop Pets page: Automatic, Night Sky, Rainy, Sunrise, Northern Lights and Snowy" loading="lazy"><img class="only-dark" src="img/new/sky-dark.png?v=4dbace45" alt="" loading="lazy"></div>
+        <h3>Pets, one click away</h3>
+        <p>Turn them on or off right from the menu bar.</p>
+        <div class="pic"><img class="only-light" src="img/new/menu-light.png?v=32aa8e12" width="680" height="340" alt="The menu bar panel with its new Pets switch" loading="lazy"><img class="only-dark" src="img/new/menu-dark.png?v=a502f07b" width="680" height="340" alt="" loading="lazy"></div>
       </article>
     </div>
-    <div class="plus rv"><b>Plus</b><span>Fixed: NASA videos in Discover</span></div>
+    <div class="plus rv"><b>Plus</b><span>Fixed: some videos froze for a few seconds, again and again</span><span>Fixed: upright videos lay sideways on the Lock Screen</span><span>Sidebar names always fit</span><span>An easier first start</span><span>Follows Reduce Motion</span></div>
     <p class="upgrade rv">Already have Dewdesk? <a href="https://dewdesk.pratyush-iitb.com/download">Download this version</a> and drag it into Applications over the old one.</p>
   </section>
 
@@ -190,7 +178,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
       <div class="kicker">Install</div>
       <h2>Opening Dewdesk the first time</h2>
       <p class="muted">Dewdesk is a free hobby project and isn't signed with a paid Apple developer account, so macOS asks
-        you to approve it once. After that it opens normally. <a href="help.html">Stuck?</a></p>
+        you to approve it once. After that it opens normally; an update may ask again. <a href="help.html">Stuck?</a></p>
     </div>
     <div class="install rv">
       <div>
@@ -256,7 +244,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 17z"/></svg></span><div><b>Weather, if you ask</b><p>Only when you set a city: its name and rounded coordinates go to Open-Meteo, for your effects and Dewy's sky.<span class="for-android"> Or tap <span class="ui">Use my location</span>: your rough location, rounded to about 1 km.</span><span class="for-mac"> Or click <span class="ui">Use My Location</span>: your rough location, rounded to about 1 km. Apple looks up the city's name.</span></p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>Discover, while you use it</b><p>Searches go to NASA and ESO, and the videos come from them.</p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><div><b>Other people's websites, if you open them</b><p>Discover's wallpaper sites (MoeWalls, MotionBGs, WallpaperWaifu, LiveWallpapers4Free) and Get Pets (petdex.dev) see your visit, as in any browser. So does any website you open to add a video from. The lists that block ads there come from easylist.to.</p></div></li>
-          <li class="for-mac"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6" cy="6.5" r=".5" fill="currentColor"/></svg></span><div><b>Windows, never their content</b><p>Effects and pets know where windows are, not what's in them. No Screen Recording permission.</p></div></li>
+          <li class="for-mac"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6" cy="6.5" r=".5" fill="currentColor"/></svg></span><div><b>Windows, never their content</b><p>Effects and pets know where windows are and which app is full screen, not what's in them. No Screen Recording permission.</p></div></li>
           <li class="for-mac"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><b>Calendar stays on your Mac</b><p>Only if you turn on the clock's calendar line. Events are read on your Mac and never sent.</p></div></li>
           <li class="for-android"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span><div><b>Notifications, only for downloads</b><p>Android asks once, when your first video downloads, so you can see its progress.</p></div></li>
         </ul>
@@ -272,7 +260,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
           <dl class="req">
             <dt>Mac</dt><dd>Apple silicon, M1 or later</dd>
             <dt>macOS</dt><dd>14 Sonoma or later</dd>
-            <dt>Version</dt><dd>0.1.3</dd>
+            <dt>Version</dt><dd>0.1.4</dd>
             <dt>Size</dt><dd>13 MB</dd>
             <dt>Price</dt><dd>Free</dd>
           </dl>
@@ -283,7 +271,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
           <svg class="chip" viewBox="0 0 120 120" aria-hidden="true"><rect x="36" y="12" width="48" height="96" rx="11" fill="#211936" stroke="currentColor" stroke-width="3"/><rect x="41" y="20" width="38" height="78" rx="5" fill="#3a2d63"/><circle cx="60" cy="94" r="0"/><path d="M48 46c6-6 18-6 24 0" stroke="#b79bff" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="60" cy="68" r="7" fill="#b79bff" opacity=".7"/></svg>
           <dl class="req">
             <dt>Phone</dt><dd>Android 10 or later</dd>
-            <dt>Version</dt><dd>1.0</dd>
+            <dt>Version</dt><dd>1.1</dd>
             <dt>Size</dt><dd>6 MB</dd>
             <dt>Price</dt><dd>Free</dd>
           </dl>

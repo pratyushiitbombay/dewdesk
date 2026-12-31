@@ -51,11 +51,11 @@ Live video wallpapers, real-time weather effects, a video on your Lock Screen an
 3. Open **System Settings ▸ Privacy & Security** and click **Open Anyway** next to "Dewdesk was blocked".
 4. Confirm with your Mac password. Dewy hops onto your desktop.
 
-Dewdesk is a free hobby project, so it isn't signed with a paid Apple developer account. You approve it once; after that it opens normally. The [website](https://dewdesk.pratyush-iitb.com/#install) shows each step with pictures.
+Dewdesk is a free hobby project, so it isn't signed with a paid Apple developer account. You approve it once; after that it opens normally, though an update may ask again. The [website](https://dewdesk.pratyush-iitb.com/#install) shows each step with pictures.
 
 ## Privacy
 
-No accounts, analytics or tracking. Your videos stay on your Mac. It only goes online for what you ask: weather for effects and Dewy (if you set a city), and NASA and ESO videos while you browse them. Details on the [website](https://dewdesk.pratyush-iitb.com/#privacy).
+No accounts, analytics or tracking. Your videos stay on your Mac. It goes online for weather (if you set a city), for the videos and pets you browse, and once a day to check for a new version. Details on the [website](https://dewdesk.pratyush-iitb.com/#privacy).
 
 ---
 
