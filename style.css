@@ -53,7 +53,7 @@ body.fx-glass .top::before { content: ""; position: absolute; inset: 0; z-index:
   -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); border-bottom: 1px solid var(--line); opacity: 0; transition: opacity .25s }
 body.fx-glass.scrolled .top::before { opacity: 1 }
 .brand { display: flex; align-items: center; gap: 10px; font: 700 22px var(--f-display); text-decoration: none; color: var(--ink) }
-.brand img { width: 34px; height: 34px }
+.brand img { width: 34px; height: 34px; border-radius: 22% }
 .top nav { display: flex; gap: 22px; font-size: 15px }
 .top nav a { color: var(--muted); text-decoration: none } .top nav a:hover { color: var(--ink) }
 .theme { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface);
