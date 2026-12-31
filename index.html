@@ -357,23 +357,8 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
     while (this.t >= a.d) { this.t -= a.d; this.i++; if (this.i >= a.f.length) { if (this.then) { var n = this.then; this.then = null; this.play(n); a = A[this.anim]; } else this.i = 0; } }
     if (!sheet.complete) return; var f = a.f[this.i]; var W = this.cv.width, H = this.cv.height; this.ctx.clearRect(0, 0, W, H); this.ctx.drawImage(sheet, f[0], f[1], 120, 145, 0, 0, W, H);
   };
-  var hero = new Pet(document.getElementById('heroPet'), 'walk'), sit = new Pet(document.getElementById('sitPet'), 'sit'), nap = new Pet(document.getElementById('sleepPet'), 'sleep'), wave = new Pet(document.getElementById('wavePet'), 'idle');
+  var hero = new Pet(document.getElementById('heroPet'), 'walk'), sit = new Pet(document.getElementById('sitPet'), 'sit'), nap = new Pet(document.getElementById('sleepPet'), 'sleep');
   var heroEl = hero.cv, x = 10, dir = 1, mode = 'walk', modeT = 7000;
-  /* What's new: Dewy runs about in the card: [move, where to (0-1) or for how long (ms)] */
-  var show = [['walk', .8], ['wave', 1100], ['jump', 950], ['walk', .45], ['jump', 950], ['walk', .02], ['wave', 1100], ['walk', .6], ['jump', 950], ['jump', 950], ['walk', .25], ['wave', 1100]];
-  var wx = 0, wdir = 1, wi = 0, wt = 0, wEl = wave.cv;
-  function act(k) { wi = k % show.length; wt = 0; var m = show[wi][0]; wave.play(m === 'jump' ? 'happy' : m); }
-  function playShow(dt) {
-    var room = wEl.parentNode.clientWidth - wEl.offsetWidth, s = show[wi], y = 0; wt += dt;
-    if (s[0] === 'walk') {
-      var to = s[1] * room; wdir = to < wx ? -1 : 1; wx += wdir * dt * .13;
-      if ((to - wx) * wdir <= 0) { wx = to; act(wi + 1); }
-    } else { if (s[0] === 'jump') y = -34 * Math.abs(Math.sin(wt / s[1] * Math.PI * 2)); if (wt >= s[1]) { y = 0; act(wi + 1); } }
-    wEl.style.transform = 'translate(' + wx + 'px,' + y + 'px) scaleX(' + wdir + ')';
-    wave.step(show[wi][0] === 'walk' ? dt * 1.7 : dt);
-  }
-  act(0);
-  wEl.addEventListener('click', function () { act(2); });
   function hop() { if (!body.classList.contains('fx-dewy') && hero.anim !== 'walk') return; mode = 'stop'; modeT = 1600; hero.play('happy', 'idle'); }
   heroEl.addEventListener('click', function (e) { e.stopPropagation(); mode = 'stop'; modeT = 1400; hero.play('air', 'happy'); setTimeout(function () { hero.play('happy', 'idle'); }, 360); });
   var dl = document.getElementById('dlBtn');
@@ -390,7 +375,6 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
     } else if (modeT <= 0) { mode = 'walk'; modeT = 6000 + Math.random() * 5000; hero.play('walk'); if (Math.random() < .5) dir = -dir; }
     heroEl.style.transform = 'translateX(' + x + 'px) scaleX(' + dir + ')';   // Dewy looks the way it walks
     hero.step(reduce ? 0 : dt); sit.step(reduce ? 0 : dt); nap.step(reduce ? 0 : dt);
-    if (reduce) wave.step(0); else playShow(dt);
     texture(now, dt);
     requestAnimationFrame(frame);
   }
