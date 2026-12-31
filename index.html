@@ -26,7 +26,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
 <link rel="apple-touch-icon" href="img/icon-light.png?v=9d431181">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fredoka:wght@500;600;700&family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=0aa0a842">
+<link rel="stylesheet" href="style.css?v=259ae86a">
 </head>
 <body class="fx-round fx-dewy fx-tilt fx-shiny fx-blur fx-star fx-glass fx-loop fx-spot fx-reveal bg-glow tex-galaxy">
 
@@ -36,7 +36,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
 
   <header class="top">
     <a class="brand" href="#top"><img class="icon-light" src="img/icon-light.png?v=9d431181" alt=""><img class="icon-dark" src="img/icon-dark.png?v=9b3af642" alt="">Dewdesk</a>
-    <nav><a class="for-mac" href="#new">What's new</a><a class="for-mac" href="#features">Features</a><a class="for-mac" href="#install">Install</a><a class="for-android" href="#phone-features">Features</a><a class="for-android" href="#android-install">Install</a><a href="#privacy">Privacy</a><a href="credits.html">Credits</a>
+    <nav><a class="for-mac" href="#new">What's new</a><a class="for-mac" href="#features">Features</a><a class="for-mac" href="#install">Install</a><a class="for-android" href="#phone-features">Features</a><a class="for-android" href="#android-install">Install</a><a href="#privacy">Privacy</a><a href="help.html">Help</a><a href="credits.html">Credits</a>
       <span class="switch" role="group" aria-label="Device"><a href="#mac" data-v="mac">Mac</a><a href="#android" data-v="android">Android</a></span></nav>
     <div class="tools"><a class="hdl for-android" href="https://dewdesk.pratyush-iitb.com/download-android" tabindex="-1" title="Download for Android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M5 21h14"/></svg><span>Download</span></a><a class="hdl for-mac" href="https://dewdesk.pratyush-iitb.com/download" tabindex="-1" title="Download for Mac"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M5 21h14"/></svg><span>Download for Mac</span></a>
     <button class="theme" id="themeBtn" type="button" title="Light or dark" aria-label="Switch between light and dark">
@@ -190,7 +190,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
       <div class="kicker">Install</div>
       <h2>Opening Dewdesk the first time</h2>
       <p class="muted">Dewdesk is a free hobby project and isn't signed with a paid Apple developer account, so macOS asks
-        you to approve it once. After that it opens normally.</p>
+        you to approve it once. After that it opens normally. <a href="help.html">Stuck?</a></p>
     </div>
     <div class="install rv">
       <div>
@@ -202,7 +202,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
           <li><div><strong>Confirm</strong>Click <span class="ui">Open Anyway</span> again and enter your Mac password. Dewy
             hops onto your desktop and a short welcome helps you pick a first wallpaper.</div></li>
         </ol>
-        <div class="why"><b>Is it safe?</b> The app has no accounts, ads or tracking. It only goes online for the things you ask it to do, listed under Privacy below.</div>
+        <div class="why"><b>Is it safe?</b> The app has no accounts, ads or tracking. What it goes online for is listed under <a href="#privacy">Privacy</a> below.</div>
       </div>
       <div class="dialog-wrap">
         <canvas class="pet poses" id="sitPet" width="96" height="116" aria-hidden="true"></canvas>
@@ -251,10 +251,11 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
         <h2 class="for-mac">Your videos stay on your Mac</h2><h2 class="for-android">Your videos stay on your phone</h2>
         <div class="pills"><span>No account</span><span>No tracking</span><span>On-device</span></div>
         <ul class="plist">
-          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.2 7 9.5 4-1.3 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>No tracking in the app</b><p>No accounts, no analytics. Once a day the app asks GitHub for the newest version number, and feedback is sent only when you press Send.</p></div></li>
-          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><b>A simple visit counter</b><p>This website counts visits and downloads as daily totals. No cookies, no IP addresses kept.</p></div></li>
-          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 17z"/></svg></span><div><b>Weather, if you ask</b><p>Only when you set a city: its name and rounded coordinates go to Open-Meteo, for your effects and Dewy's sky.<span class="for-android"> Or tap <span class="ui">Use my location</span>: your rough location, rounded to about 1 km.</span></p></div></li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.2 7 9.5 4-1.3 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>No tracking in the app</b><p>No accounts, no analytics. Once a day the app asks GitHub for the newest version number, and feedback is sent only when you press Send: your message, your email if you add it, and your device model and versions if you include them.</p></div></li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><b>A simple visit counter</b><p>This website keeps daily totals of visits and downloads, by country and the site that linked here. To count you once, it keeps a scrambled code for up to two days. No cookies, no IP addresses kept.</p></div></li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 17z"/></svg></span><div><b>Weather, if you ask</b><p>Only when you set a city: its name and rounded coordinates go to Open-Meteo, for your effects and Dewy's sky.<span class="for-android"> Or tap <span class="ui">Use my location</span>: your rough location, rounded to about 1 km.</span><span class="for-mac"> Or click <span class="ui">Use My Location</span>: your rough location, rounded to about 1 km. Apple looks up the city's name.</span></p></div></li>
           <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>Discover, while you use it</b><p>Searches go to NASA and ESO, and the videos come from them.</p></div></li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><div><b>Other people's websites, if you open them</b><p>Discover's wallpaper sites (MoeWalls, MotionBGs, WallpaperWaifu, LiveWallpapers4Free) and Get Pets (petdex.dev) see your visit, as in any browser. So does any website you open to add a video from. The lists that block ads there come from easylist.to.</p></div></li>
           <li class="for-mac"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6" cy="6.5" r=".5" fill="currentColor"/></svg></span><div><b>Windows, never their content</b><p>Effects and pets know where windows are, not what's in them. No Screen Recording permission.</p></div></li>
           <li class="for-mac"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><b>Calendar stays on your Mac</b><p>Only if you turn on the clock's calendar line. Events are read on your Mac and never sent.</p></div></li>
           <li class="for-android"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span><div><b>Notifications, only for downloads</b><p>Android asks once, when your first video downloads, so you can see its progress.</p></div></li>
@@ -305,7 +306,7 @@ if (location.hostname === "pratyush-iitb.com") location.replace("https://dewdesk
     </div>
     <div class="frow">
       <span class="by">Made by <a href="https://pratyush-iitb.com/">Pratyush</a> <a class="gh" href="https://github.com/pratyushiitbombay" target="_blank" rel="noopener" aria-label="Pratyush on GitHub" title="Pratyush on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></span>
-      <span class="flinks"><a href="credits.html">Credits</a><a href="https://github.com/pratyushiitbombay/dewdesk/releases">All releases</a></span>
+      <span class="flinks"><a href="help.html">Help</a><a href="credits.html">Credits</a><a href="https://github.com/pratyushiitbombay/dewdesk/releases">All releases</a></span>
       <a class="up" href="#top" title="Back to top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
     </div>
   </footer>

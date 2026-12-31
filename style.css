@@ -307,6 +307,7 @@ body:not(.fx-dewy) .lc-nap .zz, body:not(.fx-dewy) #sleepPet { display: none }
 .cgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
 .ccard { display: grid; align-content: start; gap: 10px; padding: 24px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line) }
 .ccard:first-child { grid-row: span 2 }
+.help .ccard { grid-row: auto; scroll-margin-top: 90px }
 .ccard h2 { font-size: 20px }
 .ccard .ci { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--dew-soft); color: var(--dew) }
 .ccard .ci svg { width: 22px; height: 22px }
